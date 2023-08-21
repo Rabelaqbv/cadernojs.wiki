@@ -2,7 +2,7 @@ Tutorial 1-Criando olá mundo JS
 
 *Passo 1: Primeiro criamos uma pagina htmlindex.html
 
-*Passo 2: Dentro do corpo do html criamos um título<h1> Exibir Ola mundo</h1>
+*Passo 2: Dentro do corpo do html criamos um título<h1>Exibir Ola mundo</h1>
 
 *Passo 3: depois criamos um botao:<button type=" button" onclick="ola()">Exibir Olá mundo</button>
 
